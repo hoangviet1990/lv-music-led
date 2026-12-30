@@ -1,5 +1,10 @@
 # LV Music LED
 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Platform: ESP32-C3](https://img.shields.io/badge/platform-ESP32--C3-orange.svg)
+![Language: Rust](https://img.shields.io/badge/language-Rust-red.svg)
+![Version](https://img.shields.io/badge/version-2.5.25%20Lite-green.svg)
+
 **ESP32-C3 music-reactive LED controller in Rust** — 100 FastLED-style
 effects driven by an INMP441 microphone, with a built-in WiFi control
 panel (Neon Glass UI, Vietnamese/English). By **LE HOANG VIET**.
@@ -127,9 +132,15 @@ Full-white current is about 60 mA per LED (80 mA RGBW). Size the supply
 and wiring for your strip, add a fuse on the LED power line, and keep
 the firmware current limit at or below what your supply can deliver.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Suggested GitHub topics:
+`esp32-c3`, `rust`, `ws2812b`, `led-strip`, `music-reactive`,
+`esp-hal`, `inmp441`, `embedded`.
+
 ## License
 
-License: to be decided by author.
+MIT — see [LICENSE](LICENSE). Copyright © 2026 LE HOANG VIET.
 
 ---
 
@@ -153,4 +164,4 @@ tiếng Việt/English. Tác giả **LE HOANG VIET**.
 - Nạp firmware: `cd firmware && cargo run --release`
   (Windows chạy `nap-firmware.bat`)
 
-Giấy phép: tác giả sẽ quyết định sau.
+Giấy phép: MIT — xem [LICENSE](LICENSE). Bản quyền © 2026 LE HOANG VIET.

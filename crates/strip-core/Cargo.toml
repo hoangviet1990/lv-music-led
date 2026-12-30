@@ -1,0 +1,6 @@
+[package]
+name = "strip-core"
+version = "2.5.25"
+edition = "2021"
+description = "LV Music LED core: 100 music-reactive effects (no_std) — LE HOANG VIET"
+license = "MIT"

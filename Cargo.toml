@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/strip-core"]
+# firmware/ là crate riêng cho ESP32-C3 (target riscv32imc), không build trên host.
+exclude = ["firmware"]
+
+[profile.release]
+opt-level = 3
+lto = true

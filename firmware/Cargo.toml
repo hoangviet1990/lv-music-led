@@ -1,0 +1,28 @@
+[package]
+name = "lv-music-led-firmware"
+version = "2.5.25"
+edition = "2021"
+description = "LV Music LED - ESP32-C3 music-reactive LED controller firmware — LE HOANG VIET"
+license = "MIT"
+
+[dependencies]
+strip-core = { path = "../crates/strip-core" }
+esp-hal = { version = "~1.2", features = ["esp32c3", "unstable"] }
+esp-println = { version = "0.16", features = ["esp32c3"] }
+esp-backtrace = { version = "0.18", features = ["esp32c3", "panic-handler", "println"] }
+esp-bootloader-esp-idf = { version = "0.6", features = ["esp32c3"] }
+esp-storage = { version = "0.10", features = ["esp32c3"] }
+
+esp-radio = { version = "=1.0.0-beta.1", features = ["esp32c3", "wifi", "esp-alloc", "unstable"] }
+esp-rtos = { version = "0.4", features = ["esp32c3", "esp-radio", "esp-alloc"] }
+esp-alloc = { version = "0.11", features = ["esp32c3"] }
+smoltcp = { version = "0.13", default-features = false, features = ["alloc", "medium-ethernet", "proto-ipv4", "socket-tcp", "socket-udp", "auto-icmp-echo-reply"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+# Firmware là workspace độc lập: không bị Cargo.toml ở thư mục cha
+# (ví dụ Desktop) nhận nhầm thành workspace của nó.
+[workspace]

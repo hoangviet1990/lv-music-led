@@ -1,0 +1,13 @@
+[build]
+target = "riscv32imc-unknown-none-elf"
+
+[target.riscv32imc-unknown-none-elf]
+# v2.5.4 Lite: mot slot factory, nap USB kem bang phan vung.
+runner = "espflash flash --monitor --partition-table partitions.csv"
+rustflags = ["-C", "link-arg=-Tlinkall.x", "-C", "force-frame-pointers"]
+
+[env]
+ESP_HAL_CONFIG_PLACE_RMT_DRIVER_IN_RAM = "true"
+# Chặn build nếu main stack tụt dưới 32 KB — phòng tràn stack khi
+# thêm buffer static lớn.
+ESP_HAL_CONFIG_ENSURE_MAIN_STACK_MINIMUM = "32768"

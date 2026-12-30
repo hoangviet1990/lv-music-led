@@ -18,6 +18,14 @@ panel (Neon Glass UI, Vietnamese/English). By **LE HOANG VIET**.
 
 ![100 effects montage](assets/montage-100-hieu-ung.png)
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=WCWl56E2BK0">
+    <img src="https://img.youtube.com/vi/WCWl56E2BK0/hqdefault.jpg" alt="LV Music LED demo video" width="480">
+  </a>
+</p>
+
+<p align="center"><strong>Watch demo / Xem video demo:</strong> <a href="https://www.youtube.com/watch?v=WCWl56E2BK0">https://www.youtube.com/watch?v=WCWl56E2BK0</a></p>
+
 ## Features
 
 - 100 music-reactive effects in 10 families (noise palette, sine waves,
@@ -70,6 +78,12 @@ learns the room noise profile (fan/aircon may run as usual); the strip
 flashes green once when calibration is done.
 
 ## Panel
+
+<p align="center">
+  <img src="assets/panel.png" alt="LV Music LED WiFi panel (Neon Glass)" width="360">
+  <br>
+  <em>WiFi control panel — effect grid, Auto DJ, mirror effect, brightness and mic sensitivity. / Panel điều khiển WiFi — lưới hiệu ứng, Auto DJ, hiệu ứng gương, độ sáng và độ nhạy mic.</em>
+</p>
 
 Join WiFi **`LV-LED`** (default password `12345678`, change it in
 `firmware/src/config.rs`) and open **http://192.168.4.1/** — most phones

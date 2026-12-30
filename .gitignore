@@ -1,0 +1,17 @@
+# Rust build output
+target/
+firmware/target/
+*.bin
+*.elf
+
+# Packages / archives
+*.zip
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

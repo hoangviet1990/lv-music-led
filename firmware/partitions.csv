@@ -1,0 +1,7 @@
+# Name,    Type, SubType, Offset,   Size,     Flags
+# v2.5.4 Lite: mot slot factory duy nhat (khong OTA). nvs giu nguyen
+# offset 0x9000/size 0x6000 nhu cac ban truoc de khong mat cau hinh
+# LED/ngon ngu da luu. Nap ban Lite qua USB mot lan (doi bang phan vung).
+nvs,       data, nvs,     0x9000,   0x6000,
+phy_init,  data, phy,     0xf000,   0x1000,
+factory,   app,  factory, 0x10000,  0x1F0000,
